@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"robocopy ''VibeCodingTest'' ''EducationManagement'' /E /MOVE /NFL /NDL /NJH /NJS /nc /ns /np\")",
+      "Bash(npm run dev:*)",
+      "Bash(del \"D:\\07. Development\\01. Source\\10. GitLab - Latest\\12. SWSMES-AS-JSG\\EducationManagement\\app\\layout.ts\")",
+      "Bash(move \"D:\\07. Development\\01. Source\\10. GitLab - Latest\\12. SWSMES-AS-JSG\\EducationManagement\\layout.tsx\" \"D:\\07. Development\\01. Source\\10. GitLab - Latest\\12. SWSMES-AS-JSG\\EducationManagement\\app\\layout.tsx\")",
+      "Bash(powershell -Command \"Remove-Item ''D:\\07. Development\\01. Source\\10. GitLab - Latest\\12. SWSMES-AS-JSG\\EducationManagement\\app\\layout.ts''\")",
+      "Bash(powershell -Command \"Move-Item ''D:\\07. Development\\01. Source\\10. GitLab - Latest\\12. SWSMES-AS-JSG\\EducationManagement\\layout.tsx'' ''D:\\07. Development\\01. Source\\10. GitLab - Latest\\12. SWSMES-AS-JSG\\EducationManagement\\app\\layout.tsx''\")",
+      "Bash(powershell -Command:*)",
+      "Bash(npm cache clean:*)",
+      "Bash(npm install)",
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(npm install:*)",
+      "Bash(npx ts-node:*)",
+      "Bash(npx tsx:*)",
+      "Bash(curl:*)",
+      "Bash(ipconfig:*)",
+      "Bash(findstr:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
